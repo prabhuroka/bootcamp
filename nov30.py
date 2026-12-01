@@ -39,3 +39,35 @@ for i in range(1,len(input)):
 
 compressed.append(input[-1] + str(count))
 print(compressed)
+
+output = ''.join(compressed)
+print(output)
+
+input = 'programming'   # Duplicates removed
+output = 'progamin'
+
+placeholder = []
+
+for char in input:     # LIST NOT GOOD FOR SEARCHING AS IT WILL INCREASE COMPLEXITY (0(N2))
+    if char not in placeholder:
+        placeholder.append(char)
+output = ''.join(placeholder)
+
+print(output)
+
+
+input = 'programming'   # Duplicates removed  (better version)
+output = 'progamin'
+
+placeholder = []
+st = set()
+
+for char in input:     # SET USED FOR SEARCHING for better complexity
+    if char not in st:
+        placeholder.append(char)
+        st.add(char)
+output = ''.join(placeholder)
+
+print(output)
+
+
