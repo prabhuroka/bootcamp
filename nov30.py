@@ -25,3 +25,17 @@ for char in input1:     ##LOOP to check the string
     if dict1[char] == 1:
         print(char)
         break
+input = "aabcccccaaa"
+output = "a2b1c5a3"    #String Compression into some kind of count for repeating character continously
+
+compressed = []
+count = 1
+for i in range(1,len(input)):
+    if input[i] == input[i-1]:
+        count += 1
+    else:
+        compressed.append(input[i-1] + str(count))
+        count = 1
+
+compressed.append(input[-1] + str(count))
+print(compressed)
