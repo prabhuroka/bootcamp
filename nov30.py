@@ -19,3 +19,9 @@ print('')
 for d in dict1.keys():
     if dict1[d] > 1:
         print(dict1[d],d)
+
+#Mostly asked question::First non repeating character (CODe from 1-11 & then 24-28)
+for char in input1:     ##LOOP to check the string
+    if dict1[char] == 1:
+        print(char)
+        break
