@@ -96,38 +96,3 @@ Generate Fibonacci series up to N terms.
 Example: Input: 8
 Output: 0 1 1 2 3 5 8 13
 
-
-
-Section E - Interview Coding Questions
-Q21
-Find the first non-repeating number in a list.
-Input: [1,2,3,4,5,1,2,3]
-Output: 4
-
-Q22
-Find the Nth non-repeating number in a list.
-Input: [1,2,3,4,5,1,2,3] N = 2
-Output: 5
-Note - First non repeating is 4
-
-Q23
-Check whether two strings are anagrams.
-Input: “listen” “silent”
-Output: True
-
-Q24
-Find missing number from array.
-Input: [1,2,3,5]
-Output: 4
-
-Q25
-Find top occurring element in a list.
-Input: [1,2,2,3,3,3,4]
-Output: 3
-Bonus: Explain the difference between:
-
-List vs Tuple
-Dictionary vs Set
-Shallow Copy vs Deep Copy
-is vs ==
-append() vs extend()
