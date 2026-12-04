@@ -5,3 +5,8 @@
         result = ch + result
      print(result)
  
+#Check if a String is a Palindrome
+    s = input("Enter word“)
+    reverse = ""
+    for ch in s:
+        reverse = ch + reverse
