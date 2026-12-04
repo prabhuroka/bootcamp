@@ -10,3 +10,8 @@
     reverse = ""
     for ch in s:
         reverse = ch + reverse
+
+    if s == reverse:
+        print(“Is palindrome”)
+    else:
+        print(“Is not palindrome”)
