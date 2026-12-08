@@ -37,3 +37,11 @@ else:
 freq[ch] = 1
 for ch in freq:
 print(ch + ":" + str(freq[ch]), end=" ")
+
+#Remove duplicate characters from a string while preserving order.
+s = "programming"
+result = ""
+for ch in s:
+if ch not in result:
+result += ch
+print(result)
