@@ -45,3 +45,11 @@ for ch in s:
 if ch not in result:
 result += ch
 print(result)
+
+#Remove duplicates from a list without using set().
+s= [1, 2, 2, 3, 4, 4]
+result = []
+for x in s:
+if x not in result:
+result.append(x)
+print(result)
