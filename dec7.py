@@ -26,3 +26,14 @@ if s == s[::-1]:
 print(True)
 else:
 print(False)
+
+#Count the frequency of each character in a string.
+s = "hello"
+freq = {}
+for ch in s:
+if ch in freq:
+freq[ch] = freq[ch] + 1
+else:
+freq[ch] = 1
+for ch in freq:
+print(ch + ":" + str(freq[ch]), end=" ")
