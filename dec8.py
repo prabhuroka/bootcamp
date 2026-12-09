@@ -13,3 +13,20 @@
 # append() vs extend()
 # append() adds the passed arguments as a single element whereas extend adds
 # each item of the iterable separately.
+
+# Find top occurring element in a list.
+Input: [1,2,2,3,3,3,4]
+Output: 3
+s = [1, 2, 2, 3, 3, 3, 4]
+freq = {}
+for x in s:
+if x in freq:
+freq[x] = freq[x] + 1
+else:
+freq[x] = 1
+top = None
+top_count = 0
+for x in freq:
+if freq[x] > top_count:
+top_count = freq[x]
+top = x
