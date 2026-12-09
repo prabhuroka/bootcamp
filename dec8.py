@@ -30,3 +30,19 @@ for x in freq:
 if freq[x] > top_count:
 top_count = freq[x]
 top = x
+
+
+#Find missing number from array.
+Input: [1,2,3,5]
+Output: 4
+arr = [1, 2, 3, 5]
+count = 0
+total = 0
+for x in arr:
+count = count + 1
+total = total + x
+n = count + 1
+expected = 0
+for i in range(1, n + 1):
+expected = expected + i
+print(expected - total)
