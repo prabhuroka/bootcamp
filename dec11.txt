@@ -32,3 +32,11 @@ nano bootcamp.csv (copy & paste the data and then ctrl + s and then ctrl + x)
 hadoop fs –put bootcamp.csv /user/test/bootcamp/data/ 
 hadoop fs –cat /user/test/bootcamp/data/bootcamp.csv | head –n 5 
 hadoop fs –cat /user/test/bootcamp/data/bootcamp.csv | tail –n 5 
+
+
+
+ cd data
+mkdir data1/
+cd data1/
+hadoop fs -get /user/test/bootcamp/data/bootcamp.csv
+
