@@ -26,3 +26,9 @@ The namenode knows which rack each datanode sits in and uses that to replicate. 
 •	What is the distributed cache in MapReduce? 
 The distributed cache copies read-only files to every node that runs tasks for a job and each file is copied once per node, before the tasks start. Its use case is that map side joins, lookup or reference data, and shared configuration files.
 
+Hadoop Codes::::
+touch bootcamp.csv 
+nano bootcamp.csv (copy & paste the data and then ctrl + s and then ctrl + x) 
+hadoop fs –put bootcamp.csv /user/test/bootcamp/data/ 
+hadoop fs –cat /user/test/bootcamp/data/bootcamp.csv | head –n 5 
+hadoop fs –cat /user/test/bootcamp/data/bootcamp.csv | tail –n 5 
