@@ -11,3 +11,18 @@ HDFS fault tolerant is replication of data blocks across several datanodes.
 FsImage: snapshot of file system namespace
 Editlogs: a log of every change made since last FsImage checkpoint
 
+            
+•	If you have an input file of 350 MB, how many blocks would HDFS create and what would be the size of each block? Assuming default block size is 128MB. 
+ 
+           There would be 3 blocks with 128 size each but third block will only have 94 mb data. 
+
+
+•	How does rack awareness work in HDFS? 
+The namenode knows which rack each datanode sits in and uses that to replicate. The first replica goes on the writer’s node and then the second relica goes on the node in different rack. The third replica goes on different node on same rack as the second one.
+
+•	Is it possible to change the number of mappers to be created in a MapReduce job? 
+           The number of mappers to be created in a MapReduce job depend on the number of input splits and then blocks are created and cannot be changed whenever we want. 
+
+•	What is the distributed cache in MapReduce? 
+The distributed cache copies read-only files to every node that runs tasks for a job and each file is copied once per node, before the tasks start. Its use case is that map side joins, lookup or reference data, and shared configuration files.
+
