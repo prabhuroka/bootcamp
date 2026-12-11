@@ -1,1 +1,13 @@
+Hadoop 
+•	What are the differences between regular FileSystem and HDFS? 
+            FileSystem is normal file system usually on single machine which has no fault tolerance but HDFS is Hadoop Distributed File System is spread across many machines which has blocks replicated for fault tolerance and it is used for very large files which are then divided into many blocks(128 MB).
+ 
+ 
+•	What is HDFS fault-tolerant? 
+HDFS fault tolerant is replication of data blocks across several datanodes. 
+
+ 
+•	What are the two types of metadata that a NameNode server holds? 
+FsImage: snapshot of file system namespace
+Editlogs: a log of every change made since last FsImage checkpoint
 
