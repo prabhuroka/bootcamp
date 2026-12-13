@@ -19,3 +19,12 @@ if max_val is None or d[key] > max_val:
 max_val = d[key]
 max_key = key
 print(max_key)
+
+#Reverse a dictionary.
+Example: {“a”:1,“b”:2}
+Output: {1:“a”,2:“b”}
+d = {"a": 1, "b": 2}
+rev = {}
+for key in d:
+rev[d[key]] = key
+print(rev)
