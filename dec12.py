@@ -36,3 +36,10 @@ merged[key] = d1[key]
 for key in d2:
 merged[key] = d2[key]
 print(merged)
+
+#Count word frequency in a sentence using dictionary.
+sentence = "python is good python is easy"
+freq = {}
+for w in sentence.split():
+freq[w] = freq.get(w, 0) + 1
+print(freq)
