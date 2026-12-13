@@ -21,10 +21,18 @@ max_key = key
 print(max_key)
 
 #Reverse a dictionary.
-Example: {“a”:1,“b”:2}
-Output: {1:“a”,2:“b”}
 d = {"a": 1, "b": 2}
 rev = {}
 for key in d:
 rev[d[key]] = key
 print(rev)
+
+#Merge two dictionaries.
+d1 = {"a": 1}
+d2 = {"b": 2}
+merged = {}
+for key in d1:
+merged[key] = d1[key]
+for key in d2:
+merged[key] = d2[key]
+print(merged)
