@@ -24,3 +24,8 @@ for x in a:
 if x in b and x not in result:
 result = result + [x]
 print(result)
+
+#Find the second largest number in a list.
+lst = [10, 20, 5, 30, 25]
+lst.sort()
+print(lst[-2])
