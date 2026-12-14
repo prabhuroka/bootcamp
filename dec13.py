@@ -15,3 +15,12 @@ k = 2
 k = k % len(s)
 result = s[-k:] + s[:-k]
 print(result)
+
+#Find the intersection of two lists.
+a = [1, 2, 3, 4]
+b = [3, 4, 5, 6]
+result = []
+for x in a:
+if x in b and x not in result:
+result = result + [x]
+print(result)
