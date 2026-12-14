@@ -8,3 +8,10 @@ if i == j:
 count = count + 1
 if count > 1 and i not in dups:
 dups = du
+
+#Rotate a list by K positions.
+s = [1, 2, 3, 4, 5]
+k = 2
+k = k % len(s)
+result = s[-k:] + s[:-k]
+print(result)
