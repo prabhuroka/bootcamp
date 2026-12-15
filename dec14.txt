@@ -35,3 +35,14 @@ CREATE TABLE sales_data (
     customer_id INT,
     sale_amount FLOAT,
     region STRING
+)
+PARTITIONED BY (sale_date STRING, country STRING)
+CLUSTERED BY (product_category, customer_id) INTO 10 BUCKETS
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ','
+STORED AS ORC;
+4. Load Data into Partitioned and Bucketed Table
+When loading data, specify the partition values:
+LOAD DATA INPATH '/path/to/data/sales_2023-08-01_US.csv'
+INTO TABLE sales_data
+PARTITION (sale_date='2023-08-01', country='US');
