@@ -9,3 +9,10 @@ Group BY customers.customer_id, customers.customer_name
 SELECT customer_name, total_spending, RANK() OVER (ORDER BY total_spending
 DESC) AS spending_rank
 FROM customer_totals;
+
+'''Show categories where total sales amount is greater than 50000.'''
+SELECT products.category, SUM(orders.quantity * products.price) AS total_sales
+FROM orders
+INNER JOIN products ON orders.product_id = products.product_id
+GROUP BY products.category
+HAVING SUM(orders.quantity * products.price)> 50000;
