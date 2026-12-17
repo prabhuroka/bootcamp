@@ -22,3 +22,9 @@ FROM sales_data
 WHERE customer_id = 12345
 GROUP BY product_category
 ORDER BY total_spent DESC;
+
+
+When loading data, specify the partition values:
+LOAD DATA INPATH '/path/to/data/sales_2023-08-01_US.csv'
+INTO TABLE sales_data
+PARTITION (sale_date='2023-08-01', country='US');
