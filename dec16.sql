@@ -16,3 +16,8 @@ FROM orders
 INNER JOIN products ON orders.product_id = products.product_id
 GROUP BY products.category
 HAVING SUM(orders.quantity * products.price)> 50000;
+
+SELECT customers.customer_name, orders.order_date
+FROM customers
+INNER JOIN orders
+ON orders.customer_id = customers.customer_id;
