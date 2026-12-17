@@ -1,1 +1,24 @@
+Some Hive commands for a database table with these features:::
 
+Hive Query to create the table with partitioning and bucketing:
+CREATE TABLE sales_data (
+    sale_id INT,
+    product_id INT,
+    product_category STRING,
+    customer_id INT,
+    sale_amount FLOAT,
+    region STRING
+)
+PARTITIONED BY (sale_date STRING, country STRING)
+CLUSTERED BY (product_category, customer_id) INTO 10 BUCKETS
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ','
+STORED AS ORC;
+
+
+To analyze purchase trends for a specific customer, say customer_id = 12345, across different product categories:
+SELECT product_category, SUM(sale_amount) AS total_spent
+FROM sales_data
+WHERE customer_id = 12345
+GROUP BY product_category
+ORDER BY total_spent DESC;
