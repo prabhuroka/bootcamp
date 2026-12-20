@@ -19,3 +19,16 @@ Creating empty RDD with partition
 
 rdd10=spark.sparkContext.parallelize(data, 10)
 print("initial partition count:"+str(rdd10.getNumPartitions()))
+
+reparRdd = rdd10.repartition(4)
+print("re-partition count:"+str(reparRdd.getNumPartitions()))
+
+
+PySpark RDD Operations
+RDD transformations – Transformations are lazy operations, instead of updating an RDD, these operations return another RDD.
+RDD actions – operations that trigger computation and return RDD values.
+
+RDD Transformations with example
+
+
+rdd = spark.sparkContext.textFile("file:///home/takeo/test.txt")
