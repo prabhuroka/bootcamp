@@ -23,4 +23,8 @@ df.select(col("firstname"),col("lastname")).show()
 #Select All
 df.select("*").show()
 
+#Selects first 3 columns and top 3 rows
+df.select(df.columns[:3]).show(3)
 
+#Selects columns 2 to 4  and top 3 rows
+df.select(df.columns[2:4]).show(3)
