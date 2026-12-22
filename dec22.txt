@@ -9,3 +9,18 @@ data = [("James","Smith","USA","CA"),
 columns = ["firstname","lastname","country","state"]
 df = spark.createDataFrame(data = data, schema = columns)
 df.show(truncate=False)
+
+
+
+df.select("firstname","lastname").show()
+df.select(df.firstname,df.lastname).show()
+df.select(df["firstname"],df["lastname"]).show()
+
+#By using col() function
+from pyspark.sql.functions import col
+df.select(col("firstname"),col("lastname")).show()
+
+#Select All
+df.select("*").show()
+
+
