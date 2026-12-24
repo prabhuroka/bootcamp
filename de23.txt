@@ -2,3 +2,13 @@ Some Pyspark concepts practiced today:
 
 df=spark.read.csv("file:///home/takeo/simple-zipcodes.csv")
 df.printSchema()
+
+df.write.option("header",True) \
+        .partitionBy("state") \
+        .mode("overwrite") \
+        .csv("file:///tmp/parts/zipcodes-state")
+
+df.write.option("header",True) \
+        .partitionBy("state","city") \
+        .mode("overwrite") \
+        .csv("file:///tmp/parts/zipcodes-city-state")
