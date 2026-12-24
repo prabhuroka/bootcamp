@@ -1,2 +1,4 @@
 Some Pyspark concepts practiced today:
 
+df=spark.read.csv("file:///home/takeo/simple-zipcodes.csv")
+df.printSchema()
