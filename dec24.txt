@@ -1,4 +1,4 @@
-
+Some Pyspark commands for Hadoop:
 users.txt 
 
 3002,Nick Rimando,New York,100,5001
