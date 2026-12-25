@@ -21,3 +21,10 @@ Start Hadoop
 hadoop fs -mkdir -p /data/spark/test
 hadoop fs -put ~/users.txt /data/spark/test
 
+Create RDD over hadoop file
+
+
+rdd = sc.textFile("/data/spark/test/users.txt")
+rdd.count()
+rdd.collect()
+
