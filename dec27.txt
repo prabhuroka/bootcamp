@@ -1,3 +1,13 @@
+Partition column names are state and city
+Table Name in hive will be state_city_parquet
+
+
+spark.conf.set("hive.exec.dynamic.partition", "true")
+spark.conf.set("hive.exec.dynamic.partition.mode", "nonstrict")
+df3.write.mode("overwrite").partitionBy("state","city").format("parquet").saveAsTable("default.state_city_parquet")
+
+
+
 Select only city column when city is ASHEBORO
 sdf = spark.sql("select city from default.state_city_parquet where city='ASHEBORO'")
 sdf.printSchema()
