@@ -1,1 +1,10 @@
+Select only city column when city is ASHEBORO
+sdf = spark.sql("select city from default.state_city_parquet where city='ASHEBORO'")
+sdf.printSchema()
+sdf.show()
 
+
+Select all columns when city is MESA and State is AZ
+sdf = spark.sql("select * from default.state_city_parquet where city='MESA' and state= 'AZ' ")
+sdf.printSchema()
+sdf.show()
