@@ -15,4 +15,22 @@ How to control the parallelism in spark.
 
 We can use repartition or shuffling to control the parallelism in spark.
 
+Please explain followings
+○	Spark Driver
+The process that runs the main program, creates SparkSession, builds execution plan, schedules task and collects results.
+
+○	Execution Mode
+The mode where the driver and executors run.
+
+○	Spark executor
+It is a process on a worker node that runs tasks, hold cached data and reports back to the driver.
+
+○	Task
+The unit of work like processing one partition on one core.
+
+○	Stages
+A group of tasks that can run without moving data between executors.
+
+○	Worker Node
+A machine in the cluster that provides CPU, memory and hosts executors.
 
