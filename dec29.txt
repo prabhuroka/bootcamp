@@ -1,1 +1,6 @@
+Some Pyspark concepts:::
 
+
+●	Q1. What is the difference between map, flatmap.
+
+Map is used for a function to each element and returns only one output per input but flatmap is used for a function that returns a collection of output per input.
