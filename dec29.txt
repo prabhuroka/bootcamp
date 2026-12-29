@@ -1,6 +1,18 @@
 Some Pyspark concepts:::
 
 
-●	Q1. What is the difference between map, flatmap.
+What is the difference between map, flatmap.
 
 Map is used for a function to each element and returns only one output per input but flatmap is used for a function that returns a collection of output per input.
+
+
+What is the difference between RDD and DataFrame. 
+
+RDD does not require a schema and uses functions like map and filter to process data but DataFrame is a distributed table with named, typed columns and is faster than RDD. RDD give more control and suit unstructured data.
+
+
+How to control the parallelism in spark. 
+
+We can use repartition or shuffling to control the parallelism in spark.
+
+
