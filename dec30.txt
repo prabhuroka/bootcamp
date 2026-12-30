@@ -3,3 +3,7 @@ Write a pyspark program which reads  the above file from hadoop and introduces a
 from pyspark.sql import SparkSession
 from pyspark.sql.functions import col
 
+spark = SparkSession.builder.appName("test1").getOrCreate()
+
+schema = "dept_name string, dept_id integer, salary long"
+df = spark.read.csv("Department.txt", schema=schema)
