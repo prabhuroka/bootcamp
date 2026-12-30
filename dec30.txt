@@ -1,1 +1,5 @@
+Write a pyspark program which reads  the above file from hadoop and introduces a new column in the existing dataframe with name as doubleSalary which should have values twice as the existing salary. Convert the data into a parquet file named department.parquet. You can store this converted parquet file either on the local file system or on hadoop.
+
+from pyspark.sql import SparkSession
+from pyspark.sql.functions import col
 
