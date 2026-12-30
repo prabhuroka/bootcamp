@@ -7,3 +7,8 @@ spark = SparkSession.builder.appName("test1").getOrCreate()
 
 schema = "dept_name string, dept_id integer, salary long"
 df = spark.read.csv("Department.txt", schema=schema)
+
+result = df.withColumn("doubleSalary", col("salary") * 2)
+result.show()
+result.write.mode("overwrite").parquet("department.parquet")
+spark.stop()
