@@ -11,3 +11,8 @@ employees = spark.read.json("employee.json").dropDuplicates()
 
 employees.write.mode("overwrite").partitionBy("department").orc("employee_orc")
 
+(employees.groupBy("department")
+          .agg(avg("salary").alias("mean_salary"))
+          .orderBy(col("department").desc())
+          .show())
+spark.stop()
