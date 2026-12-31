@@ -2,5 +2,12 @@ Write a pyspark program which read employee.json and do the followings
 1.	Generate an orc file partitioned on a department for distinct employees.
 2.	Return departaments names in descending orders with their mean salary. 
 
+from pyspark.sql import SparkSession
+from pyspark.sql.functions import avg, col
 
+spark = SparkSession.builder.appName("test1").getOrCreate()
+
+employees = spark.read.json("employee.json").dropDuplicates()
+
+employees.write.mode("overwrite").partitionBy("department").orc("employee_orc")
 
