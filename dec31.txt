@@ -1,1 +1,6 @@
+Write a pyspark program which read employee.json and do the followings
+1.	Generate an orc file partitioned on a department for distinct employees.
+2.	Return departaments names in descending orders with their mean salary. 
+
+
 
